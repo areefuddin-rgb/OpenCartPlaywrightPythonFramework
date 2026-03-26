@@ -1,0 +1,3 @@
+testName,email,password,expected
+Valid login,areef13sykes@gmail.com,admin,success
+Invalid login,abcxyz@xyz.com,abcxyx,failure

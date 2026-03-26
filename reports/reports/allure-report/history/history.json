@@ -1,0 +1,1 @@
+{"541394ea0cfde4c8462c2d79980c4244":{"statistic":{"failed":0,"broken":1,"skipped":0,"passed":0,"unknown":0,"total":1},"items":[{"uid":"4bc5d6f120716857","status":"broken","statusDetails":"UnboundLocalError: cannot access local variable 'screenshot_path' where it is not associated with a value","time":{"start":1771972593405,"stop":1771972597759,"duration":4354}}]}}
